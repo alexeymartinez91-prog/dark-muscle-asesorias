@@ -1,12 +1,10 @@
 # ALEXEY MARTÍNEZ PHYSIQUE DEVELOPMENT
 
-Proyecto conceptual de demostración, no constituye una oferta de servicios de entrenamiento.
+Asesoría online de culturismo de Alexey Martínez — Classic Physique e hipertrofia.
 
-Página web premium de demostración para una marca ficticia de presentación deportiva, desarrollada por DARK WEB STUDIO como demostración de diseño web para preparadores físicos y culturismo.
+Alexey Martínez, de Viana (España), marca DARK MUSCLE. Contacto por Instagram @alexeymbonafau.
 
-No ofrece servicios reales de asesoramiento de Alexey. Las modalidades presentadas son ejemplos ficticios claramente identificados, sin contratación real ni cobros. No se inventan títulos, certificaciones, premios ni experiencia profesional.
-
-Contenidos editables para adaptar la plantilla a un cliente real.
+Planes: Esencial 49 €/mes, Pro 79 €/mes y Preparación Competición 129 €/mes, con opción trimestral.
 
 ## Publicación
 
